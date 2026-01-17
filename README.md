@@ -7,6 +7,8 @@
 
 A modern, professional AI-powered customer support interface for Olasquare Gadget and Laptop Company, built with Streamlit and LangGraph.
 
+Access the live application: (https://ai-support-for-olasquare-gadget.streamlit.app/)
+
 ## ✨ Features
 
 ### 🎨 **Modern UI/UX Design**
